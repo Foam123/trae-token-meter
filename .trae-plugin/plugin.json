@@ -1,0 +1,48 @@
+{
+  "name": "token-meter",
+  "displayName": "Token 速度与额度",
+  "version": "0.1.0",
+  "description": "显示 TRAE 对话的输出速度（tok/s）、首字延迟（TTFT）与剩余额度",
+  "author": {
+    "name": "token-meter"
+  },
+  "license": "MIT",
+  "keywords": [
+    "token",
+    "speed",
+    "tok/s",
+    "ttft",
+    "quota",
+    "credits",
+    "usage",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "i18n": {
+    "display_name": {
+      "zh-cn": "Token 速度与额度",
+      "en": "Token Meter"
+    },
+    "description": {
+      "zh-cn": "显示 TRAE 对话的输出速度（tok/s）、首字延迟（TTFT）与剩余额度",
+      "en": "Show TRAE output speed (tok/s), TTFT and remaining credits."
+    }
+  },
+  "interface": {
+    "displayName": "Token 速度与额度",
+    "shortDescription": "查看 token 输出速度、首字延迟与剩余额度",
+    "longDescription": "通过 CDP 断点采集 TRAE 真实 token 用量与服务端计时，计算输出 tok/s 和首字延迟 TTFT，并通过官方接口或标题栏显示剩余额度（credits）。",
+    "developerName": "token-meter",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "查看当前 token 输出速度、首字延迟和剩余额度"
+    ],
+    "brandColor": "#3B82F6",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}
