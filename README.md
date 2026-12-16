@@ -4,6 +4,16 @@ Trae CN（TraeCode）插件：在 Agent 对话输入框内嵌入悬浮胶囊，�
 
 所有数据均来自本机 Trae 渲染进程（CDP 断点 + 网络响应 + 标题栏 DOM）和官方额度接口，**不会上传到任何第三方服务器**。
 
+## 截图
+
+输入框内的悬浮胶囊（深色主题）：
+
+<img src="./assets/screenshots/capsule.png" alt="输入框内的 Token Meter 胶囊" width="680">
+
+展开后的详情面板（浅色主题）：
+
+<img src="./assets/screenshots/panel.png" alt="Token Meter 详情面板" width="340">
+
 ## 功能特性
 
 - **输入框内悬浮胶囊**：主题自适应玻璃样式，仅在 Agent 对话输入框可见且未被遮挡时显示；折叠时展示 `tok/s` 与剩余额度百分比，点击展开详情面板。
@@ -104,6 +114,7 @@ node token-meter.mjs uninstall [--disable-cdp]       卸载插件、停止后台
 token-meter/
 ├── .trae-plugin/plugin.json      # 插件清单（名称、版本、图标、能力声明）
 ├── assets/icon.svg               # 插件图标
+├── assets/screenshots/           # README 截图（输入框胶囊 / 详情面板）
 ├── scripts/
 │   ├── token-meter.mjs           # CLI 入口：快照、安装、后台采集、悬浮窗推送
 │   └── lib/
